@@ -90,7 +90,7 @@ function getProduct(productString) {
     case "NM":
       return "Battery (3800)";
       break;
-    case "NQ";
+    case "NQ":
       return "Battery (Imprevo)";
       break;
     default:
