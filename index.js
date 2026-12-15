@@ -84,6 +84,15 @@ function getProduct(productString) {
     case "NL":
       return "3800 Wired";
       break;
+    case "NP":
+      return "Imprevo";
+      break;
+    case "NM":
+      return "Battery (3800)";
+      break;
+    case "NQ";
+      return "Battery (Imprevo)";
+      break;
     default:
       throw new Error(
         `Invalid product string entered! \n User entered: "${productStringLower}"`
